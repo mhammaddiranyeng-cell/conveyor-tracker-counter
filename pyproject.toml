@@ -1,0 +1,16 @@
+[project]
+name = "conveyor-tracker-counter"
+version = "0.1.0"
+description = "Track, count and time PLC ejectors for objects on a conveyor belt"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26"]
+license = { text = "MIT" }
+
+[project.scripts]
+conveyor-tracker = "conveyor_tracker.cli:main"
+
+[tool.setuptools]
+packages = ["conveyor_tracker"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
